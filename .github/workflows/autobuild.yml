@@ -22,7 +22,7 @@ jobs:
       - name: Build for MacOS (Universal)
         run: python3 scripts/build_macos.py --ci-env
       - name: Upload macOS artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: TactileBrowser_macOS
           path: dist/TactileBrowser.app
@@ -39,7 +39,7 @@ jobs:
       - name: Build PocketMage app
         run: python3 scripts/build_pocketmage.py --ci-env
       - name: Upload PocketMage artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: TactileBrowser_pocketmage
           path: pocketmage-src/browser.tar
@@ -62,7 +62,7 @@ jobs:
       - name: Build Tactility app
         run: python3 scripts/build_tactility.py --ci-env
       - name: Upload Tactility artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: TactileBrowser_tactility
           path: tactility-src/build/TactileBrowser.app
@@ -79,7 +79,7 @@ jobs:
       - name: Build WASM app
         run: python3 scripts/build_wasm.py --ci-env
       - name: Upload WASM artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: TactileBrowser_wasm
           path: wasm-src/dist/
